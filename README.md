@@ -97,11 +97,46 @@ Model Context Protocol servers that expose the API to agents.
 
 - [knownwell](https://apis.io/servers/2x/knownwell/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [2X Agentic Access](https://apis.io/agentic-access/2x/2x-agentic-access/)
+
+#### JSON Schema (12)
+
+The data models the API reads and writes.
+
+- [AlignmentListResponse](https://apis.io/schemas/2x/2x-alignment-list-response/)
+- [AllStreamsListResponse](https://apis.io/schemas/2x/2x-all-streams-list-response/)
+- [APIKeyCreate](https://apis.io/schemas/2x/2x-apikey-create/)
+- [APIKeyResponse](https://apis.io/schemas/2x/2x-apikey-response/)
+- [ClientAlignmentResponse](https://apis.io/schemas/2x/2x-client-alignment-response/)
+- [ClientDetailResponse](https://apis.io/schemas/2x/2x-client-detail-response/)
+- [ClientListResponse](https://apis.io/schemas/2x/2x-client-list-response/)
+- [PortfolioDetailResponse](https://apis.io/schemas/2x/2x-portfolio-detail-response/)
+- [PortfolioHealthResponse](https://apis.io/schemas/2x/2x-portfolio-health-response/)
+- [PortfolioListResponse](https://apis.io/schemas/2x/2x-portfolio-list-response/)
+- [StreamDetailResponse](https://apis.io/schemas/2x/2x-stream-detail-response/)
+- [StreamListResponse](https://apis.io/schemas/2x/2x-stream-list-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [2X Context](https://apis.io/jsonld/2x/2x-context/)
+
 #### Overlays (1)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [2X Knownwell Overlay](https://apis.io/overlays/2x/2x-knownwell-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [2X API Rules](https://apis.io/rules/2x/2x-rules/)
 
 #### Security (2)
 
@@ -142,23 +177,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 34.6** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 40.3** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.7 |
-| Contract quality | 41.4 |
-| Contract governance | 4.5 |
-| Operational transparency | 47.4 |
+| Contract quality | 59.6 |
+| Contract governance | 22.0 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 37.5 |
-| Access clarity | 10.5 |
+| Access clarity | 12.8 |
 
-**Agent readiness 48.8** — agent-ready (gated down from agent-native)
+**Agent readiness 49.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
@@ -178,8 +213,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 28.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/2x/](https://apis.io/providers/2x/).
 
